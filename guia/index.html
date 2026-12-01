@@ -258,8 +258,8 @@
     <h3>Diga o que vigiar</h3>
     <p>O exemplo já liga o quadro da máquina; as outras seções vêm comentadas, com nomes de exemplo. Para ligar uma, tire o <code>#</code> do começo das linhas dela e troque os nomes pelos seus serviços, logs, sites e pastas.</p>
 <pre><span class="k">mkdir</span> -p ~/.config/painel-jarvis
-<span class="k">painel-jarvis</span> exemplo &gt; ~/.config/painel-jarvis/painel.toml
-<span class="k">nano</span> ~/.config/painel-jarvis/painel.toml</pre>
+<span class="k">painel-jarvis</span> exemplo &gt; ~/.config/arckhe-painel-jarvis/painel.toml
+<span class="k">nano</span> ~/.config/arckhe-painel-jarvis/painel.toml</pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
@@ -288,7 +288,7 @@
 
   <div class="step" id="passo-6"><div class="b">6</div><div>
     <h3>Abra o painel no navegador</h3>
-    <p>Sem senha, ele só aceita a própria máquina: até o <code>--bind 0.0.0.0</code> volta sozinho para 127.0.0.1 e avisa no terminal. Para abrir de outro aparelho, defina uma senha (12 caracteres ou mais; fica em <code>~/.config/painel-jarvis/senha.json</code>) e escute na rede.</p>
+    <p>Sem senha, ele só aceita a própria máquina: até o <code>--bind 0.0.0.0</code> volta sozinho para 127.0.0.1 e avisa no terminal. Para abrir de outro aparelho, defina uma senha (12 caracteres ou mais; fica em <code>~/.config/arckhe-painel-jarvis/senha.json</code>) e escute na rede.</p>
 <pre><span class="k">painel-jarvis</span> web                  <span class="c"># http://127.0.0.1:8790/</span>
 <span class="k">painel-jarvis</span> senha
 <span class="k">painel-jarvis</span> web --bind 0.0.0.0    <span class="c"># na rede de casa, com login</span></pre>

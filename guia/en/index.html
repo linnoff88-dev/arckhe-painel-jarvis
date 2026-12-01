@@ -258,8 +258,8 @@
     <h3>Choose what to monitor</h3>
     <p>The example already enables the machine panel; the other sections are commented out, with sample names. To enable one, remove the <code>#</code> at the start of its lines and replace the names with your own services, logs, sites, and folders.</p>
 <pre><span class="k">mkdir</span> -p ~/.config/painel-jarvis
-<span class="k">painel-jarvis</span> exemplo &gt; ~/.config/painel-jarvis/painel.toml
-<span class="k">nano</span> ~/.config/painel-jarvis/painel.toml</pre>
+<span class="k">painel-jarvis</span> exemplo &gt; ~/.config/arckhe-painel-jarvis/painel.toml
+<span class="k">nano</span> ~/.config/arckhe-painel-jarvis/painel.toml</pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
@@ -288,7 +288,7 @@
 
   <div class="step" id="passo-6"><div class="b">6</div><div>
     <h3>Open the dashboard in your browser</h3>
-    <p>Without a password, it only accepts connections from the same machine: even <code>--bind 0.0.0.0</code> automatically falls back to 127.0.0.1 and displays a warning in the terminal. To open it from another device, set a password (12 characters or more; stored in <code>~/.config/painel-jarvis/senha.json</code>) and listen on the network.</p>
+    <p>Without a password, it only accepts connections from the same machine: even <code>--bind 0.0.0.0</code> automatically falls back to 127.0.0.1 and displays a warning in the terminal. To open it from another device, set a password (12 characters or more; stored in <code>~/.config/arckhe-painel-jarvis/senha.json</code>) and listen on the network.</p>
 <pre><span class="k">painel-jarvis</span> web                  <span class="c"># http://127.0.0.1:8790/</span>
 <span class="k">painel-jarvis</span> senha
 <span class="k">painel-jarvis</span> web --bind 0.0.0.0    <span class="c"># on the home network, with login</span></pre>

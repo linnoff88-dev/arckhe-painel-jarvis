@@ -1,4 +1,4 @@
-"""Senha do painel (scrypt da stdlib) e sessões por cookie, guardadas em ~/.config/painel-jarvis/ (modo 600)."""
+"""Senha do painel (scrypt da stdlib) e sessões por cookie, guardadas em ~/.config/arckhe-painel-jarvis/ (modo 600)."""
 import hashlib
 import hmac
 import json

@@ -1,6 +1,6 @@
 """Configuraçêo em painel.toml (stdlib: tomllib). Cada seçêo liga um quadro; sem a seçêo, o quadro nêo aparece.
 
-Procura, nesta ordem: $PAINEL_JARVIS_CONFIG, ./painel.toml, ~/.config/painel-jarvis/painel.toml.
+Procura, nesta ordem: $PAINEL_JARVIS_CONFIG, ./painel.toml, ~/.config/arckhe-painel-jarvis/painel.toml.
 Sem arquivo nenhum, liga só o quadro da máquina (funciona em qualquer Linux).
 """
 import os

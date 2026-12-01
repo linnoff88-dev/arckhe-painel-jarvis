@@ -1,5 +1,5 @@
 # painel.toml do painel-jarvis. Cada seçêo liga um quadro; apague a que nêo quiser.
-# Lugar: ./painel.toml, ~/.config/painel-jarvis/painel.toml ou $PAINEL_JARVIS_CONFIG.
+# Lugar: ./painel.toml, ~/.config/arckhe-painel-jarvis/painel.toml ou $PAINEL_JARVIS_CONFIG.
 
 [painel]
 titulo = "Painel do Jarvis"

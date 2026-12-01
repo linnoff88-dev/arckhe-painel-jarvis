@@ -42,7 +42,7 @@ The `uso` dashboard connects to your metrics: your script collects them (and dec
 ```bash
 pipx install git+https://github.com/linnoff88-dev/painel-jarvis    # or pip install in a venv (activate the venv first)
 mkdir -p ~/.config/painel-jarvis
-painel-jarvis exemplo > ~/.config/painel-jarvis/painel.toml   # enables the machine; remove "#" from the sections you want
+painel-jarvis exemplo > ~/.config/arckhe-painel-jarvis/painel.toml   # enables the machine; remove "#" from the sections you want
 painel-jarvis cartoes                                          # check in the terminal
 ```
 
@@ -51,7 +51,7 @@ painel-jarvis cartoes                                          # check in the te
 | # | Step | Command | Who |
 |---|---|---|---|
 | 1 | Install the package | `pipx install git+https://github.com/linnoff88-dev/painel-jarvis` | 🧠 You |
-| 2 | Write `painel.toml` (what to monitor) | `painel-jarvis exemplo > ~/.config/painel-jarvis/painel.toml` | 🧠 You |
+| 2 | Write `painel.toml` (what to monitor) | `painel-jarvis exemplo > ~/.config/arckhe-painel-jarvis/painel.toml` | 🧠 You |
 | 3 | Check the dashboards in the terminal | `painel-jarvis cartoes` · `painel-jarvis falhas` | 🧠 You |
 | 4 | Connect to Jarvis: INTELECTO (same Python environment: same venv or `pipx inject intelecto …`) | `"plugins": ["painel"]` in `config.json` or `INTELECTO_PLUGINS=painel` | 🧠 You |
 | 5 | Connect to any MCP agent | `claude mcp add painel -- painel-jarvis mcp` | 🧠 You |

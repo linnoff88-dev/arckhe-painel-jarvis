@@ -1,8 +1,8 @@
 ï»¿# painel-jarvis
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -46,7 +46,7 @@ O quadro `uso` êÂ© a ponte para os seus nêÂºmeros: o seu script coleta
 ```bash
 pipx install git+https://github.com/linnoff88-dev/painel-jarvis    # ou pip install num venv (ative o venv antes)
 mkdir -p ~/.config/painel-jarvis
-painel-jarvis exemplo > ~/.config/painel-jarvis/painel.toml   # liga a mêÂ¡quina; tire o "#" das seêÂ§êÂµes que quiser
+painel-jarvis exemplo > ~/.config/arckhe-painel-jarvis/painel.toml   # liga a mêÂ¡quina; tire o "#" das seêÂ§êÂµes que quiser
 painel-jarvis cartoes                                          # confere no terminal
 ```
 
@@ -55,7 +55,7 @@ painel-jarvis cartoes                                          # confere no term
 | # | Passo | Comando | Quem |
 |---|---|---|---|
 | 1 | Instalar o pacote | `pipx install git+https://github.com/linnoff88-dev/painel-jarvis` | ê°Å¸Â§Â  vocêÂª |
-| 2 | Escrever o `painel.toml` (o que vigiar) | `painel-jarvis exemplo > ~/.config/painel-jarvis/painel.toml` | ê°Å¸Â§Â  vocêÂª |
+| 2 | Escrever o `painel.toml` (o que vigiar) | `painel-jarvis exemplo > ~/.config/arckhe-painel-jarvis/painel.toml` | ê°Å¸Â§Â  vocêÂª |
 | 3 | Conferir os quadros no terminal | `painel-jarvis cartoes` êÂ· `painel-jarvis falhas` | ê°Å¸Â§Â  vocêÂª |
 | 4 | Ligar no Jarvis: INTELECTO (mesmo Python: mesmo venv ou `pipx inject intelecto ê¢â¬Â¦`) | `"plugins": ["painel"]` no `config.json` ou `INTELECTO_PLUGINS=painel` | ê°Å¸Â§Â  vocêÂª |
 | 5 | Ligar em qualquer agente MCP | `claude mcp add painel -- painel-jarvis mcp` | ê°Å¸Â§Â  vocêÂª |
@@ -103,6 +103,6 @@ LicenêÂ§a MIT êÂ· feito pelo [ARCKHÉ](https://ARCKHÉ AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

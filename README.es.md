@@ -42,7 +42,7 @@ El panel `uso` conecta tus datos: tu script los recopila (y decide si puede llam
 ```bash
 pipx install git+https://github.com/linnoff88-dev/painel-jarvis    # o pip install en un venv (activa el venv antes)
 mkdir -p ~/.config/painel-jarvis
-painel-jarvis exemplo > ~/.config/painel-jarvis/painel.toml   # activa la máquina; quita el "#" de las secciones que quieras
+painel-jarvis exemplo > ~/.config/arckhe-painel-jarvis/painel.toml   # activa la máquina; quita el "#" de las secciones que quieras
 painel-jarvis cartoes                                          # revisa en la terminal
 ```
 
@@ -51,7 +51,7 @@ painel-jarvis cartoes                                          # revisa en la te
 | # | Paso | Comando | Quién |
 |---|---|---|---|
 | 1 | Instalar el paquete | `pipx install git+https://github.com/linnoff88-dev/painel-jarvis` | 🧠 tú |
-| 2 | Escribir el `painel.toml` (qué vigilar) | `painel-jarvis exemplo > ~/.config/painel-jarvis/painel.toml` | 🧠 tú |
+| 2 | Escribir el `painel.toml` (qué vigilar) | `painel-jarvis exemplo > ~/.config/arckhe-painel-jarvis/painel.toml` | 🧠 tú |
 | 3 | Revisar los paneles en la terminal | `painel-jarvis cartoes` · `painel-jarvis falhas` | 🧠 tú |
 | 4 | Conectarlo a Jarvis: INTELECTO (mismo Python: mismo venv o `pipx inject intelecto …`) | `"plugins": ["painel"]` en `config.json` o `INTELECTO_PLUGINS=painel` | 🧠 tú |
 | 5 | Conectarlo a cualquier agente MCP | `claude mcp add painel -- painel-jarvis mcp` | 🧠 tú |

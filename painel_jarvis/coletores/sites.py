@@ -14,7 +14,7 @@ from ..cartao import Cartao
 def checar(url):
     t0 = time.time()
     try:
-        r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "painel-jarvis/1 (disponibilidade)"}), timeout=8)
+        r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "arckhe-painel-jarvis/1 (disponibilidade)"}), timeout=8)
         r.close()
         return url, r.status < 400, f"{int((time.time() - t0) * 1000)} ms"
     except urllib.error.HTTPError as e:
