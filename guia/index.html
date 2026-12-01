@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>painel-jarvis — o que falhou hoje? seu Jarvis responde</title>
 <meta name="description" content="Pergunte ao seu Jarvis o que falhou hoje e ele responde com o estado real da sua máquina, dos serviços, das rotinas e dos sites. Plugin do INTELECTO, servidor MCP e painel instalável no celular, em Python puro.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-painel-jarvis/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-painel-jarvis/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-painel-jarvis/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -126,7 +127,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/painel-jarvis" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-painel-jarvis" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -139,17 +140,17 @@
       <p class="lead">Você só descobre que o backup parou, o bot caiu ou o site saiu do ar quando alguém reclama. Com o painel-jarvis, você pergunta ao seu assistente de IA (INTELECTO, Claude Code, Codex…) e ele mostra o que está de pé e o que caiu.</p>
       <div class="cta">
         <a class="btn" href="#problema">Entender em 3 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/painel-jarvis" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-painel-jarvis" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Painel Jarvis: o que falhou hoje? Seu Jarvis responde. Máquina, serviços, rotinas e sites, no seu assistente e no celular"></figure>
+    <figure><img src="../capa/capa.png" alt="Painel Jarvis: o que falhou hoje? Seu Jarvis responde. Máquina, serviços, rotinas e sites, no seu assistente e no celular"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
   <p>Quem deixa coisas rodando sozinhas no computador (um assistente, um backup, um robô que publica vídeo, um site) costuma saber que algo quebrou só quando alguém reclama. O painel-jarvis é um pequeno programa em Python que olha tudo isso por você: memória e disco da máquina, serviços, rotinas, sites e o que mudou nos seus projetos. Você vê num painel que abre no celular como um app, ou simplesmente pergunta ao seu assistente de IA "o que falhou hoje?". Precisa de um computador com Linux e Python 3.11 ou mais novo.</p>
-  <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Os seis quadros do painel: máquina, serviços, rotinas, sites, o que fizemos e no celular" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Os seis quadros do painel: máquina, serviços, rotinas, sites, o que fizemos e no celular" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
@@ -245,12 +246,12 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Instale o pacote</h3>
     <p>O jeito mais simples é o <code>pipx</code>, que instala programas Python sem bagunçar o sistema e põe o comando <code>painel-jarvis</code> em <code>~/.local/bin</code> (o mesmo caminho que o serviço do passo 7 usa). No Ubuntu: <code>sudo apt install pipx</code> e depois <code>pipx ensurepath</code> (feche e abra o terminal).</p>
-<pre><span class="k">pipx install</span> <span class="s">git+https://github.com/linnoff88-dev/painel-jarvis</span>
+<pre><span class="k">pipx install</span> <span class="s">git+https://github.com/linnoff88-dev/arckhe-painel-jarvis</span>
 <span class="k">painel-jarvis</span> --version   <span class="c"># 1.0.1</span>
 
 <span class="c"># alternativa, num ambiente virtual:</span>
 <span class="k">python3</span> -m venv ~/.venv-painel &amp;&amp; <span class="k">source</span> ~/.venv-painel/bin/activate
-<span class="k">pip install</span> <span class="s">git+https://github.com/linnoff88-dev/painel-jarvis</span>
+<span class="k">pip install</span> <span class="s">git+https://github.com/linnoff88-dev/arckhe-painel-jarvis</span>
 <span class="c"># (no venv, o comando fica em ~/.venv-painel/bin/painel-jarvis: use esse caminho no passo 7)</span></pre>
   </div></div>
 
@@ -274,7 +275,7 @@
 
   <div class="step" id="passo-4"><div class="b">4</div><div>
     <h3>Ligue no INTELECTO</h3>
-    <p>O plugin precisa estar no mesmo Python do INTELECTO v2.3 ou mais novo: instale os dois no mesmo ambiente virtual, ou, se o INTELECTO foi instalado com pipx, use <code>pipx inject intelecto git+https://github.com/linnoff88-dev/painel-jarvis</code>. Depois ligue o plugin pelo nome. Ele ganha <code>painel_resumo</code>, <code>painel_falhas</code> e <code>painel_quadro</code>. Um plugin nunca substitui as ferramentas de fábrica.</p>
+    <p>O plugin precisa estar no mesmo Python do INTELECTO v2.3 ou mais novo: instale os dois no mesmo ambiente virtual, ou, se o INTELECTO foi instalado com pipx, use <code>pipx inject intelecto git+https://github.com/linnoff88-dev/arckhe-painel-jarvis</code>. Depois ligue o plugin pelo nome. Ele ganha <code>painel_resumo</code>, <code>painel_falhas</code> e <code>painel_quadro</code>. Um plugin nunca substitui as ferramentas de fábrica.</p>
 <pre><span class="k">INTELECTO_PLUGINS</span>=painel <span class="k">intelecto</span>
 <span class="c"># ou, fixo: "plugins": ["painel"] em ~/.intelecto2/config.json</span></pre>
   </div></div>
@@ -338,7 +339,7 @@ FIM
   <div class="wrap">
     <div class="pill">Python puro</div><div class="pill">MCP</div><div class="pill">PWA</div><div class="pill">MIT</div>
     <p style="margin-top:18px">painel-jarvis · plugin do INTELECTO e de qualquer Jarvis ·
-      <a href="https://github.com/linnoff88-dev/painel-jarvis">linnoff88-dev/painel-jarvis</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-painel-jarvis">linnoff88-dev/painel-jarvis</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

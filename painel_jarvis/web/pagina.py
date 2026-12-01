@@ -1,6 +1,6 @@
 """HTML do painel e do login (uma página, sem build). Instalável no celular: manifesto + sw.js + ícones."""
 
-COR = "#0c0c10"
+COR = "#0a0a14"
 
 HEAD = f"""<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex"><meta name="theme-color" content="{COR}"><meta name="mobile-web-app-capable" content="yes">
@@ -8,7 +8,7 @@ HEAD = f"""<meta charset="utf-8"><meta name="viewport" content="width=device-wid
 <link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><link rel="icon" href="/icone-192.png"><link rel="apple-touch-icon" href="/icone-180.png">
 <script>if('serviceWorker' in navigator)addEventListener('load',function(){{navigator.serviceWorker.register('/sw.js').catch(function(){{}})}})</script>"""
 
-CSS = """:root{--bg:#0c0c10;--card:#15151c;--line:#26262f;--tx:#e7e7ea;--fraco:#8b8b98;--am:#FACC15;--ok:#4ade80;--av:#fbbf24;--er:#f87171}
+CSS = """:root{--bg:#0a0a14;--card:#15151c;--line:#26262f;--tx:#e7e7ea;--fraco:#8b8b98;--am:#FACC15;--ok:#4ade80;--av:#fbbf24;--er:#f87171}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.2rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
 h1{font-size:1.15rem;margin:0}h1 b{color:var(--am)}.hora{color:var(--fraco);font-size:.85rem}
@@ -28,7 +28,7 @@ footer{color:var(--fraco);font-size:.8rem;text-align:center;padding:0 1rem 2rem}
 button{background:none;border:1px solid var(--line);color:var(--tx);border-radius:.5rem;padding:.35rem .7rem;font:inherit;font-size:.85rem}
 .login{max-width:22rem;margin:18vh auto;padding:1.5rem;background:var(--card);border:1px solid var(--line);border-radius:1rem}
 .login input{width:100%;padding:.7rem;margin:.8rem 0;border-radius:.5rem;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:inherit}
-.login button{width:100%;padding:.7rem;background:var(--am);color:#0c0c10;font-weight:700;border:0}.msg{color:var(--er);font-size:.9rem}"""
+.login button{width:100%;padding:.7rem;background:var(--am);color:#0a0a14;font-weight:700;border:0}.msg{color:var(--er);font-size:.9rem}"""
 
 JS = r"""(function(){'use strict';
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -52,7 +52,7 @@ def painel(titulo, atualizar_s, com_senha):
     return f"""<!doctype html><html lang="pt-BR"><head>{HEAD}<title>{titulo}</title><style>{CSS}</style></head><body>
 <header><div><h1 id="tit">{titulo}</h1><div class="hora" id="hora">lendo…</div></div>{sair}</header>
 <div class="faixa ok" id="faixa">lendo…</div><main id="cards"></main>
-<footer>Toque num quadro para ver o detalhe · <a href="https://github.com/linnoff88-dev/painel-jarvis">painel-jarvis</a></footer>
+<footer>Toque num quadro para ver o detalhe · <a href="https://github.com/linnoff88-dev/arckhe-painel-jarvis">painel-jarvis</a></footer>
 <script>window.ATUALIZAR={int(atualizar_s)}</script><script>{JS}</script></body></html>"""
 
 
@@ -76,5 +76,5 @@ SW = """// painel-jarvis: sem cache (dado ao vivo); sem rede, mostra "sem conex�
 self.addEventListener('install',function(){self.skipWaiting()});
 self.addEventListener('activate',function(e){e.waitUntil(self.clients.claim())});
 self.addEventListener('fetch',function(e){if(e.request.mode!=='navigate')return;
-  e.respondWith(fetch(e.request).catch(function(){return new Response('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><body style="background:#0c0c10;color:#e7e7ea;font:16px system-ui;display:grid;place-items:center;height:100vh;margin:0;text-align:center"><div><p style="color:#FACC15;font-weight:700;font-size:1.2rem">Sem conexêo com o painel</p><button onclick="location.reload()" style="padding:.7rem 1.3rem;border:0;border-radius:.6rem;background:#FACC15;font-weight:700">Tentar de novo</button></div>',{headers:{'Content-Type':'text/html; charset=utf-8'}})}))});
+  e.respondWith(fetch(e.request).catch(function(){return new Response('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><body style="background:#0a0a14;color:#e7e7ea;font:16px system-ui;display:grid;place-items:center;height:100vh;margin:0;text-align:center"><div><p style="color:#FACC15;font-weight:700;font-size:1.2rem">Sem conexêo com o painel</p><button onclick="location.reload()" style="padding:.7rem 1.3rem;border:0;border-radius:.6rem;background:#FACC15;font-weight:700">Tentar de novo</button></div>',{headers:{'Content-Type':'text/html; charset=utf-8'}})}))});
 """
