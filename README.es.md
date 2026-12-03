@@ -94,4 +94,4 @@ systemctl --user daemon-reload
 python3 -m pytest -q
 ```
 
-Licencia MIT · hecho por [ARCKHÉ](https://ARCKHÉ AI).
+Licencia MIT · hecho por [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/).
