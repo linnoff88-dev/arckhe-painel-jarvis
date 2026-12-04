@@ -1,6 +1,6 @@
 # painel-jarvis
 
-[![painel-jarvis: what failed today? Your Jarvis answers](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-painel-jarvis/guia/en/)
+[![painel-jarvis: what failed today? Your Jarvis answers](https://linnoff88-dev.github.io/arckhe-painel-jarvis/guia/)](https://linnoff88-dev.github.io/arckhe-painel-jarvis/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md) · [Guide/Guía](https://linnoff88-dev.github.io/arckhe-painel-jarvis/guia/en/)**
 
