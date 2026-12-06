@@ -92,4 +92,4 @@ systemctl --user daemon-reload
 python3 -m pytest -q
 ```
 
-Licença MIT · feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-painel-jarvis).
+Licença MIT · feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-painel-jarvis/).
